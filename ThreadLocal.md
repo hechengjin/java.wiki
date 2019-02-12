@@ -1,3 +1,6 @@
+ThreadLocal:为共享变量在每一个线程中都创建一个副本，每一个线程可以访问自己内部的副本变量
+  -->共享变量在多个线程并行访问时的安全性
+
 `public class ThreadLocalDemo {
 
 //    private static  Integer num = 0;
