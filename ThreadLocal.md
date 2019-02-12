@@ -37,3 +37,5 @@ Thread-1:5\
 Thread-3:5\
 Thread-2:5\
 Thread-4:5
+
+![ThreadLocal结构内部](https://github.com/hechengjin/java/blob/master/mavenArchetypeQuickstart/src/main/java/com/maven/archetype/threadlocal/threadlocals.png)
