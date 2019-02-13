@@ -1,4 +1,5 @@
-
+![](https://github.com/hechengjin/java/blob/master/resource/JDK.png)
+![](https://github.com/hechengjin/java/blob/master/resource/JVM.png)
 程序计数器（Program Counter Register）
 　　这和计算机操作系统中的程序计数器类似，在计算机操作系统中程序计数器表示这个进程要执行的下个指令的地址，对于JVM中的程序计数器可以看做是当前线程所执行的字节码的行号指示器，每个线程都有一个程序计数器（这很好理解，每个线程都有在执行任务，如果线程切换后要能保证能恢复到正确的位置），重要的一点——程序计数器，这是JVM规范中唯一一个没有规定会导致OutOfMemory（内存泄露，下文简称OOM）的区域。换句话上图中的其余4个区域，都有可能导致OOM。
 ☆虚拟机栈（Java Virtual Machine Stacks）
