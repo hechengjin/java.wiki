@@ -1,1 +1,3 @@
-![java构架图](http://www.firemail.wang:8088/data/attachment/forum/201901/08/142617l8k5scbym8bk1b8j.jpg)
+![java构架图](https://github.com/hechengjin/java/blob/master/resource/java%E6%9E%B6%E6%9E%84.jpg)
+
+![java架构图2](https://github.com/hechengjin/java/blob/master/resource/java%E6%9E%B6%E6%9E%842.png)
